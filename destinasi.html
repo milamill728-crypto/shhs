@@ -1,0 +1,118 @@
+<!Doctype html>
+<html lang="en" dir="itr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial scale1.0">
+    <title>Ambon</title>
+    <link rel="stylesheet" href="destinasi.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  </head>
+  <body>
+    
+    <header>
+       <div id="menu-bar" class="fas fa-bars"></div>
+    <a href="#" class="logo"><span></span>Ambon</a>
+    
+    <nav class="navbar">
+      <a href="#home">home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="#packages">packages</a>
+      <a href="#services">services</a>
+      <a href="#gallery">gallery</a>
+      <a href="#review">review</a>
+      <a href="#contact">contact</a>
+    </nav>
+    
+    <div class="icons">
+      <i class="fas fa-search" id="search-btn"></i>
+    </div>
+    
+    <form action="" class="search-bar-container">
+      <input type="search" id="search-bar" placeholder="search here...">
+      <label for="search-bar" class="fas fa-search"></label>
+    </form>
+    </header>
+   
+          <section class="home">
+      <img src="jembatan.jpg"> 
+      </section>
+      
+      <section>
+        <div class="container">
+          <div class="card__container">
+            <article class="card__article">
+              <img src=".jpg" alt="image" class="card__img">
+              
+              <div class="card__data">
+                <span class="card__description">Vancouver mountain, canada</span>
+                <h2 class="card__title">The Greet pait</h2>
+                <a href="#" class="card__button">Read More</a>
+              </div>
+            </article>
+            
+            <article class="card__article">
+              <img src=".jpg" alt="image" class="card__img">
+              
+              <div class="card__data">
+                <span class="card__description">poon hill, nepal</span>
+                <h2 class="card__title">starry night</h2>
+                <a href="#" class="card__button">Read More</a>
+              </div>
+            </article>
+            
+            <article class="card__article">
+              <img src=".jpg" alt="image" class="card__img">
+              
+              <div class="card__data">
+                <span class="card__description">bojcin foreash, serbia</span>
+                <h2 class="card__title">path of peace</h2>
+                <a href="#" class="card__button">Read More</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      
+      <section class="gallery">
+
+  <div class="grid">
+
+    <div class="item"
+      data-img="1.jpg"
+      data-user="@explorebandung"
+      data-link="https://instagram.com/explorebandung">
+      
+      <img src="img1.jpg">
+      <span class="ig">📷</span>
+    </div>
+
+    <div class="item"
+      data-img="2.jpg"
+      data-user="@visitindonesia"
+      data-link="https://instagram.com/visitindonesia">
+      
+      <img src="img2.jpg">
+      <span class="ig">📷</span>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+
+    <span class="close" onclick="closePopup()">✕</span>
+
+    <img id="popupImg">
+
+    <h3 id="popupUser"></h3>
+
+    <a id="popupLink" target="_blank">
+      Lihat di Instagram
+    </a>
+
+  </div>
+</div>
+    <script src="pesan4.js"></script>
